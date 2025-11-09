@@ -1,2 +1,3 @@
-# mini_game
-my mini games
+# 五子棋
+简单的五子棋小游戏，可实现人机对战
+
